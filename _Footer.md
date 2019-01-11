@@ -2,3 +2,4 @@ Play Report:Fri Jan 11 08:22:57 IST 2019 ,total time:36000.0 ,score:70.0, Time l
 Play Report:Fri Jan 11 09:00:25 IST 2019 ,total time:58700.0 ,score:56.3, Time left:41300.0, kill by ghosts:0, out of box:0 , average = -53.448821081831 , max = 63.8 map:Ex4_OOP_example1
 Play Report:Fri Jan 11 09:01:53 IST 2019 ,total time:33400.0 ,score:76.6, Time left:66600.0, kill by ghosts:0, out of box:1 , average = 37.132643884892026 , max = 83.0 map:Ex4_OOP_example2
 Play Report:Fri Jan 11 09:03:11 IST 2019 ,total time:49700.0 ,score:56.3, Time left:50300.0, kill by ghosts:0, out of box:1 , average = -133.81670428893904 , max = 65.1 map:Ex4_OOP_example3
+Play Report:Fri Jan 11 09:58:35 IST 2019 ,total time:20800.0 ,score:80.2, Time left:79200.0, kill by ghosts:0, out of box:1 , average = 33.31760461760469 , max = 81.2 map:Ex4_OOP_example4
