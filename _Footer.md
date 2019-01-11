@@ -1,0 +1,1 @@
+Play Report:Fri Jan 11 08:22:57 IST 2019 ,total time:36000.0 ,score:70.0, Time left:64000.0, kill by ghosts:0, out of box:1 , average = -21.716239316239147 , max = 71.4 map map:Ex4_OOP_example7
