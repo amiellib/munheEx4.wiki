@@ -1,0 +1,23 @@
+in the map when you can use shortcut in keyboard 
+
+its go to all platforms + letter
+(windows is ctrl)
+(mac is cmd)
+
+n=new
+
+r=run
+
+e=exit
+
+m=my_packman
+
+d=slow down
+
+u=fast forward
+
+o=open
+
+m=automated
+
+
