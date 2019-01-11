@@ -1,7 +1,7 @@
 **play with automated mode:**
 
 ***
-Play Report:Fri Jan 11 09:00:25 IST 2019 ,total time:58700.0 ,score:56.3, Time left:41300.0, kill by ghosts:0, out of box:0 , average = -53.448821081831 , max = 63.8             map:Ex4_OOP_example1
+Play Report:Fri Jan 11 09:00:25 IST 2019 ,total time:58700.0 ,score:56.3, Time left:41300.0, kill by ghosts:0, out of box:0 , average = -53.448821081831 , max = 63.8              map:Ex4_OOP_example1
 
 Play Report:Fri Jan 11 09:01:53 IST 2019 ,total time:33400.0 ,score:76.6, Time left:66600.0, kill by ghosts:0, out of box:1 , average = 37.132643884892026 , max = 83.0           map:Ex4_OOP_example2
 
