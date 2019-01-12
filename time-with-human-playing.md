@@ -25,6 +25,7 @@ Play Report:Sat Jan 12 21:49:18 IST 2019 ,total time:34600.0 ,score:68.4, Time l
 
 Ex4_OOP_example8:
 
+Play Report:Sat Jan 12 22:03:23 IST 2019 ,total time:81000.0 ,score:32.0, Time left:19000.0, kill by ghosts:0, out of box:0 , average = -159.12614913176705 , max = 50.3
 
 Ex4_OOP_example9:
-
+Play Report:Sat Jan 12 22:06:15 IST 2019 ,total time:63300.0 ,score:49.7, Time left:36700.0, kill by ghosts:0, out of box:0 , average = -129.77614678899064 , max = 63.2
