@@ -1,6 +1,13 @@
 **play with automated mode:**
 
 ***
+
+max:max points from the server at the time of ending the game
+
+score: how many points we got on running
+
+average: average points from the server divide by numbers of play from server
+
 Ex4_OOP_example1:
 
 Play Report:Fri Jan 11 09:00:25 IST 2019 ,total time:58700.0 ,score:56.3, Time left:41300.0, kill by ghosts:0, out of box:0 , average = -53.448821081831 , max = 63.8 
