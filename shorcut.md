@@ -1,4 +1,4 @@
-in the map when you can use shortcut in keyboard 
+in the map you can use shortcut using the keyboard 
 
 its go to all platforms + letter
 (windows is ctrl)
