@@ -10,7 +10,7 @@ r=run
 
 e=exit
 
-m=my_packman
+p=my_packman
 
 d=slow down
 
