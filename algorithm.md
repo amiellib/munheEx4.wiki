@@ -8,10 +8,6 @@ the algorithm check what is the shortest way from the packman to the fruit he wa
 
 1)if there is no box on the way just move to eat the fruit
 
-2)if we have a box on the way check 
-if there a box on the way we dont "add" him.
+2)if we have a box on the way check for a path with corner of the boxes that on the way(or other if they are Also blocked) to the fruit.
 
-if there no box in the way we add him to can be a way.
-
-after that the algoritem look for the shortest path to a fruit and start moving to it, each update its check again if its still where the packman still need to move.
- 
+3)move  the packman on the angle he need to move
